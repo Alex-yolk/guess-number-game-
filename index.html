@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- 网页的"头部"，放一些设置信息 -->
+    <meta charset="UTF-8">
+    <!-- 设置网页标题（显示在浏览器标签上） -->
+    <title>猜数字游戏</title>
+    <!-- 引入样式文件，让网页变好看 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 网页的"身体"，显示在页面上的内容都在这里 -->
+
+    <div class="game-box">
+        <!-- 游戏标题 -->
+        <h1>🎮 猜数字游戏</h1>
+
+        <!-- 游戏说明 -->
+        <p class="description">
+            我想了一个 1 到 100 之间的数字<br>
+            你能猜出来吗？
+        </p>
+
+        <!-- 输入区域 -->
+        <div class="input-area">
+            <input type="number" id="guessInput" placeholder="输入你的猜测" min="1" max="100">
+            <button onclick="checkGuess()">我猜是这个！</button>
+        </div>
+
+        <!-- 显示结果的区域 -->
+        <p id="message"></p>
+
+        <!-- 显示猜测次数 -->
+        <p id="count">已经猜了 0 次</p>
+
+        <!-- 重新开始按钮（一开始隐藏） -->
+        <button id="restartBtn" onclick="restartGame()" style="display: none;">再玩一次</button>
+    </div>
+
+    <!-- 引入功能文件，让游戏能运行 -->
+    <script src="script.js"></script>
+</body>
+</html>

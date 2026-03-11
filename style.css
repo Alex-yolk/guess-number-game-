@@ -1,0 +1,118 @@
+/* *
+ * 这是样式文件
+ * 负责让网页变好看
+ * */
+
+/* 设置整个网页的背景 */
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);  /* 渐变色背景 */
+    font-family: "Microsoft YaHei", "微软雅黑", sans-serif;  /* 使用微软雅黑字体 */
+    display: flex;  /* 使用弹性布局 */
+    justify-content: center;  /* 水平居中 */
+    align-items: center;  /* 垂直居中 */
+    min-height: 100vh;  /* 最小高度是屏幕高度 */
+    margin: 0;  /* 去掉默认边距 */
+}
+
+/* 游戏主盒子 */
+.game-box {
+    background-color: white;  /* 白色背景 */
+    padding: 40px;  /* 内边距40像素 */
+    border-radius: 20px;  /* 圆角20像素 */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);  /* 阴影效果 */
+    text-align: center;  /* 文字居中 */
+    min-width: 300px;  /* 最小宽度 */
+}
+
+/* 标题样式 */
+h1 {
+    color: #333;  /* 深灰色 */
+    margin-bottom: 10px;
+}
+
+/* 说明文字样式 */
+.description {
+    color: #666;  /* 中灰色 */
+    margin-bottom: 30px;
+    line-height: 1.6;  /* 行高 */
+}
+
+/* 输入区域 */
+.input-area {
+    margin-bottom: 20px;
+}
+
+/* 输入框样式 */
+#guessInput {
+    width: 150px;
+    padding: 12px 20px;
+    font-size: 18px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    outline: none;  /* 去掉点击时的蓝色边框 */
+    transition: border-color 0.3s;  /* 边框颜色变化有动画 */
+}
+
+/* 输入框获得焦点时的样式 */
+#guessInput:focus {
+    border-color: #667eea;  /* 变成紫色 */
+}
+
+/* 按钮通用样式 */
+button {
+    background-color: #667eea;  /* 紫色背景 */
+    color: white;  /* 白色文字 */
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;  /* 鼠标变成手形 */
+    transition: all 0.3s;  /* 所有变化都有动画 */
+    margin: 5px;
+}
+
+/* 按钮鼠标悬停时的样式 */
+button:hover {
+    background-color: #764ba2;  /* 深紫色 */
+    transform: translateY(-2px);  /* 向上移动2像素 */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);  /* 阴影 */
+}
+
+/* 提示信息样式 */
+#message {
+    font-size: 20px;
+    font-weight: bold;  /* 加粗 */
+    min-height: 30px;  /* 最小高度，避免内容变化时跳动 */
+    margin: 20px 0;
+}
+
+/* 猜大了的提示（红色） */
+.too-big {
+    color: #e74c3c;
+}
+
+/* 猜小了的提示（蓝色） */
+.too-small {
+    color: #3498db;
+}
+
+/* 猜对了的提示（绿色） */
+.correct {
+    color: #2ecc71;
+}
+
+/* 猜测次数样式 */
+#count {
+    color: #999;
+    font-size: 14px;
+}
+
+/* 重新开始按钮的特殊样式 */
+#restartBtn {
+    background-color: #2ecc71;  /* 绿色 */
+}
+
+#restartBtn:hover {
+    background-color: #27ae60;  /* 深绿色 */
+}
